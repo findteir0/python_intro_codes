@@ -1,0 +1,27 @@
+# Aimed to create a function with paramaters that served as a calcu;atpr for two numbers only
+# User inserts two numbers and a system and receives their total back \
+# Created a for loop in a for loop, and matched paramater or input with a conditional
+
+def twonumb_calc(a,b,operation):
+    def add():
+        return a + b
+    def subtract():
+        return a - b 
+    def multiply():
+        return a*b
+    def divide():
+        return a / b
+        
+  
+        
+    if operation == "add":
+        return add()
+    elif operation == "subtract":
+        return subtract() 
+    elif operation == "multiply":
+        return multiply() 
+    elif operation == "divide":
+        return divide() 
+        
+fitz_numbers = twonumb_calc(1000,100,"multiply")
+print(fitz_numbers)
